@@ -22,7 +22,7 @@ export const Route = createFileRoute("/company/")({
 function RouteComponent() {
   const locale = getLocale();
   // Comparing two share URLs, we can see which parameter to tweak to change the language without going to the full API-key embed approach
-  const mapUrl = `https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.639148566826!2d139.6903493757879!3d35.68588627258575!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188d17b7bee02d%3A0x99c25292bbd24a73!2z6KW_5paw5a6_5rC06ZaT44OT44Or!5e0!3m2!1s${locale}!2sjp!4v1776324685667!5m2!1s${locale}!2sjp`;
+  const mapUrl = `https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5046.33246884287!2d139.71038450000003!3d35.6904367!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188cc2b88a5dc3%3A0xca1e50ae8b397640!2z44CSMTYwLTAwMjIgVG9reW8sIFNoaW5qdWt1IENpdHksIFNoaW5qdWt1LCAxLWNoxY1tZeKIkjM2IOaWsOWuv-esrOS4g-iRieWxseODk-ODqw!5e1!3m2!1s${locale}!2sjp!4v1797320454613!5m2!1s${locale}!2sjp`;
   return (
     <CompanyGrowthProvider>
       <main className="bg-white">
